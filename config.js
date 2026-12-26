@@ -62,7 +62,7 @@ window.CONFIG = {
   pix: {
     ativo: true,
     chave: "coutinhoester36@gmail.com",
-    posicao: {"left":32.95334215255591,"top":78.49943139501941,"width":44.325881714257186,"height":3}
+    posicao: {"left":35.40701003394569,"top":76.08285364284268,"width":41.05431933905751,"height":3}
   },
 
   // ----- TEXTOS DOS BOTÕES -----------------------------------------------
@@ -89,7 +89,7 @@ window.CONFIG = {
   // mostrarTexto: true mostra “Voltar”; false deixa apenas a área clicável.
   // A posição pode ser alterada no editor ?editor=1.
   botoesVoltar: {
-    presentes: { mostrarTexto:false, posicao: {"left":26.449229358027157,"top":86.82211537558261,"width":47.23002570886582,"height":5.843731969629566} },
+    presentes: { mostrarTexto:false, posicao: {"left":26.244759634584664,"top":90.04420441263451,"width":47.23002570886582,"height":5.843731969629566} },
     dresscode: { mostrarTexto:false, posicao: {"left":27.1597412889377,"top":88.44821976553966,"width":45.27156237519968,"height":5.149252034014983} },
     manual: { mostrarTexto:false, posicao: {"left":26.80542194988019,"top":88.72669494371326,"width":45.35462010782748,"height":4.734189967706328} },
   },
